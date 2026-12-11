@@ -6,7 +6,6 @@ Gosto de construir APIs bem organizadas, de levar projetos até o deploy e de do
 
 - 🔭 Estudando e construindo com **Java + Spring Boot**, **Node.js** e **React**
 - ☁️ Explorando arquiteturas orientadas a eventos na **AWS**
-- 🎯 Em busca da minha primeira vaga efetiva como **desenvolvedor júnior / analista de sistemas júnior**
 - 📫 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/fabricio-concei%C3%A7%C3%A3o-silva-3831292b8)
 
 ## Tecnologias
